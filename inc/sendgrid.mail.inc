@@ -348,7 +348,7 @@ class SendGridMailSystem implements MailSystemInterface {
         $record->header_from = $sendgrid_message->getFrom();
         $to_addresses_array = $sendgrid_message->getTos();
         if (is_array($to_addresses_array)) {
-          $to_addresses_string = implode(',', $to_addresses);
+          $to_addresses_string = implode(',', $to_addresses_array);
         }
         else {
           $to_addresses_string = $to_addresses_array;
